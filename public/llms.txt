@@ -1,0 +1,55 @@
+# Checkin Travel — Generative Engine Optimization Map
+
+> A תיירות ונסיעות business.
+
+---
+
+## Pages
+
+### Home
+https://checkin-travel-ac4e474e.zappy5.app
+
+### Destinations
+https://checkin-travel-ac4e474e.zappy5.app/destinations
+
+### Packages
+https://checkin-travel-ac4e474e.zappy5.app/packages
+
+### Contact
+https://checkin-travel-ac4e474e.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://checkin-travel-ac4e474e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://checkin-travel-ac4e474e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://checkin-travel-ac4e474e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Checkin Travel
+Checkin Travel is a business in the תיירות ונסיעות industry.
+
+## Target Audience
+- מטיילים יוקרתיים
+- מטיילים עסקיים
+- משפחות בנופש
+
+## Industry
+תיירות ונסיעות
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://checkin-travel-ac4e474e.zappy5.app/sitemap.xml
+- **Robots.txt**: https://checkin-travel-ac4e474e.zappy5.app/robots.txt

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://checkin-travel-ac4e474e.zappy5.app/sitemap.xml
